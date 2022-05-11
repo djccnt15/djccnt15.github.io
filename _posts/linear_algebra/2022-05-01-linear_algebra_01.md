@@ -13,10 +13,10 @@ hide_description: false
   #   530w:  /assets/img/blog/example-content-iii@0,5x.jpg
   #   265w:  /assets/img/blog/example-content-iii@0,25x.jpg
 related_posts:
-  - _posts/linear_algebra/2022-05-01-linear_algebra_01.md
+  - _posts/linearalgebra/2022-05-01-linear_algebra_01.md
 
 categories:
-  - linear_algebra
+  - linearalgebra
 tags:
   - linear algebra
   - python
