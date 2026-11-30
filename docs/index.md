@@ -6,8 +6,9 @@ hide:
 
 # Note of Jay.D
 
-![standing_on_the_shoulders_of_giants](./assets/img/standing_on_the_shoulders_of_giants_b.png#only-light)
-![standing_on_the_shoulders_of_giants](./assets/img/standing_on_the_shoulders_of_giants_w.png#only-dark)
+<div class="hero-quote-wrap">
+<p class="hero-quote hero-quote--giants">Standing on the<br>Shoulders of Giants.</p>
+</div>
 
 데이터 엔지니어링, 백엔드 엔지니어링 업무를 수행하고 있습니다.  
 

@@ -5,8 +5,9 @@ search:
 
 # About Me
 
-![googling_does_make_you_a_programmer](../../assets/img/googling_does_make_you_a_programmer_b.png#only-light)
-![googling_does_make_you_a_programmer](../../assets/img/googling_does_make_you_a_programmer_w.png#only-dark)
+<div class="hero-quote-wrap">
+<p class="hero-quote hero-quote--googling">Googling stuff online<br>does make you a<br>Programmer.</p>
+</div>
 
 ## Contacts
 
