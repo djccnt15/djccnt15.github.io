@@ -58,6 +58,13 @@ tags:
 - 글끼리는 상대 경로 Markdown 링크로 연결할 수 있습니다. 예: `[text](./2026-05-31-winpython.md)`.
 - 수식은 `pymdownx.arithmatex` + KaTeX(`$...$` / `$$...$$`)로 지원합니다. 다이어그램은 Mermaid 펜스 코드 블록(```mermaid \n ... ```)을 사용합니다 (`pymdownx.superfences` 커스텀 펜스).
 
+## 글 문체
+
+- 포트폴리오(`docs/portfolio/`), 경력(`docs/pages/about/career.md`)의 사실 나열은 명사형 종결 개조식("~적용", "~해소", "~개발")으로 작성. 명사형이 어색한 상태·현상 설명에만 "~함/~음" 허용
+- 섹션 도입·경위처럼 한 문장이 길어지는 부분도 명사형 종결로 끝내고, 문장 사이는 줄 끝 공백 두 칸으로 줄바꿈
+- "~습니다" 체는 사용하지 않음
+- 목록을 여는 연결 문장("~는 다음과 같다")은 굵은 라벨(예: **문제점**)로 대체
+
 ## 포트폴리오 항목 / nav 페이지 추가
 
 새 최상위 페이지(포트폴리오 항목, About 페이지 등)는 `mkdocs.yml`의 `nav:` 섹션에 추가해야 사이트 내비게이션에 표시됩니다. `docs/portfolio/index.md`와 `docs/pages/favorites.md`는 Material "grid cards"(`<div class="grid cards" markdown>`)로 링크된 페이지를 나열하므로, 항목을 추가할 때 기존 카드 형식을 따릅니다.

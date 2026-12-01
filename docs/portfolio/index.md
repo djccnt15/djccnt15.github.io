@@ -10,11 +10,11 @@ search:
 
 <div class="grid cards" markdown>
 
-- :fontawesome-solid-gears:{ .lg .middle } **On Device AI**
+- :fontawesome-solid-gears:{ .lg .middle } **Edge AI 판정 시스템**
 
     ---
 
-    Edge AI 시스템  
+    AI 판정 시스템 장애·지연 개선  
 
     [:octicons-arrow-right-24: Continue Reading](./edge-ai.md)
 
