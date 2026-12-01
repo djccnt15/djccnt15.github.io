@@ -32,12 +32,15 @@ LinkedIn: **[djccnt15](https://www.linkedin.com/in/djccnt15)**
 
 ## Skills for Work
 
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white){ loading=lazy }
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claudecode&logoColor=white){ loading=lazy }  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white){ loading=lazy }
 ![Java](https://img.shields.io/badge/Java-5382A1?style=flat-square&logo=openjdk&logoColor=white){ loading=lazy }
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white){ loading=lazy }
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white){ loading=lazy }
 ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white){ loading=lazy }
-![SQL](https://img.shields.io/badge/SQL-000000?style=flat-square){ loading=lazy }  
+![SQL](https://img.shields.io/badge/SQL-000000?style=flat-square){ loading=lazy }
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white){ loading=lazy }  
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=white){ loading=lazy }
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white){ loading=lazy }
 ![Flask](https://img.shields.io/badge/Flask-3BABC3?style=flat-square&logo=flask&logoColor=white){ loading=lazy }

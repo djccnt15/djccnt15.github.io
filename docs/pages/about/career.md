@@ -47,7 +47,7 @@ search:
 
 ### 2023년
 
-- 전력 차단기 제품 조립공정 비전검사 시스템 고도와 및 안정화 프로젝트
+- 전력 차단기 제품 조립공정 비전검사 시스템 고도화 및 안정화 프로젝트
     - 비전검사 SW 아키텍처 개선안 설계
         - 공통 프로세스를 추상화한 추상 클래스 설계 및 상속을 통한 공통 프로세스 관리
         - 비즈니스 프로세스 분석 기반 템플릿 메서드 패턴 적용
@@ -105,7 +105,7 @@ search:
 
 ## Conference
 
-- PyCon Korea 2025. Let's Logging Like a Pro!
+- [PyCon Korea 2025. Let's Logging Like a Pro!](https://youtu.be/abOZIhSch08?si=4rF-Y6rIvni0PBqK)
 
 ## Education
 
@@ -116,3 +116,4 @@ search:
 
 - 빅데이터분석기사, ADsP
 - 정보처리기사, SQLD
+- DAsP
