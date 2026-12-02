@@ -10,14 +10,6 @@ search:
 
 <div class="grid cards" markdown>
 
-- :fontawesome-solid-gears:{ .lg .middle } **Edge AI 판정 시스템**
-
-    ---
-
-    AI 판정 시스템 장애·지연 개선  
-
-    [:octicons-arrow-right-24: Continue Reading](./edge-ai.md)
-
 - :material-bulletin-board:{ .lg .middle } **게시판 서비스**
 
     ---
